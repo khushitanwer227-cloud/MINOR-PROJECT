@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareerGuide Pro - Your Future Starts Here</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-rocket"></i>
+                <span>CareerGuide Pro</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#quiz" class="nav-link">Career Quiz</a></li>
+                <li><a href="#careers" class="nav-link">Careers</a></li>
+                <li><a href="#resources" class="nav-link">Resources</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Discover Your Perfect Career Path</h1>
+            <p>Take our smart career assessment quiz and unlock personalized career recommendations that match your skills, interests, and personality.</p>
+            <div class="hero-buttons">
+                <a href="#quiz" class="btn btn-primary">Start Career Quiz <i class="fas fa-play"></i></a>
+                <a href="#careers" class="btn btn-secondary">Explore Careers</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="floating-card">🚀</div>
+            <div class="floating-card">💻</div>
+            <div class="floating-card">📚</div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <h2>Why Choose CareerGuide Pro?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <i class="fas fa-brain"></i>
+                    <h3>AI-Powered Assessment</h3>
+                    <p>Advanced algorithm analyzes your interests, skills, and personality for accurate career matches.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-chart-line"></i>
+                    <h3>100+ Career Profiles</h3>
+                    <p>Detailed information about salaries, job outlook, required education, and growth opportunities.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-mobile-alt"></i>
+                    <h3>Fully Responsive</h3>
+                    <p>Works perfectly on all devices - desktop, tablet, and mobile phones.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-save"></i>
+                    <h3>Save Results</h3>
+                    <p>Save your career recommendations and revisit them anytime.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Career Quiz Section -->
+    <section id="quiz" class="quiz-section">
+        <div class="container">
+            <div class="quiz-container">
+                <div class="quiz-header">
+                    <h2>🔥 Career Interest Quiz</h2>
+                    <p>Answer 10 quick questions to discover your ideal career path!</p>
+                    <div class="progress-bar">
+                        <div class="progress" id="progress"></div>
+                    </div>
+                </div>
+                <div class="quiz-content">
+                    <div class="question active" data-question="0">
+                        <h3 id="question-text">Loading questions...</h3>
+                        <div class="options" id="options"></div>
+                    </div>
+                </div>
+                <div class="quiz-controls">
+                    <button class="btn btn-secondary" id="prevBtn" style="display: none;">Previous</button>
+                    <button class="btn btn-primary" id="nextBtn">Next</button>
+                    <button class="btn btn-success" id="submitBtn" style="display: none;">Get Results</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Results Section -->
+    <section id="results" class="results-section" style="display: none;">
+        <div class="container">
+            <div class="results-container">
+                <h2>Your Career Recommendations</h2>
+                <div id="results-content"></div>
+                <div class="results-actions">
+                    <button class="btn btn-primary" onclick="restartQuiz()">Take Quiz Again</button>
+                    <button class="btn btn-secondary" onclick="saveResults()">Save Results</button>
+                    <button class="btn btn-success" onclick="shareResults()">Share Results</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Careers Section -->
+    <section id="careers" class="careers-section">
+        <div class="container">
+            <h2>Explore Popular Careers</h2>
+            <div class="search-box">
+                <i class="fas fa-search"></i>
+                <input type="text" id="careerSearch" placeholder="Search careers...">
+            </div>
+            <div class="careers-grid" id="careersGrid">
+                <!-- Careers loaded dynamically -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Resources Section -->
+    <section id="resources" class="resources-section">
+        <div class="container">
+            <h2>Learning Resources</h2>
+            <div class="resources-grid">
+                <div class="resource-card">
+                    <i class="fas fa-graduation-cap"></i>
+                    <h3>Online Courses</h3>
+                    <p>Coursera, Udemy, edX - thousands of courses for every career path</p>
+                    <a href="#" class="resource-link">Explore Courses</a>
+                </div>
+                <div class="resource-card">
+                    <i class="fas fa-book"></i>
+                    <h3>Career Books</h3>
+                    <p>Best books to guide your career journey</p>
+                    <a href="#" class="resource-link">View Books</a>
+                </div>
+                <div class="resource-card">
+                    <i class="fas fa-users"></i>
+                    <h3>Mentorship</h3>
+                    <p>Connect with industry professionals</p>
+                    <a href="#" class="resource-link">Find Mentors</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2>Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <p>careerguide@example.com</p>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <p>+1 (555) 123-4567</p>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <p>123 Career Street, Future City</p>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <textarea placeholder="Your Message" rows="5" required></textarea>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-rocket"></i>
+                        <span>CareerGuide Pro</span>
+                    </div>
+                    <p>Your trusted partner in career discovery and development.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#quiz">Career Quiz</a></li>
+                        <li><a href="#careers">Careers</a></li>
+                        <li><a href="#resources">Resources</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 CareerGuide Pro. All rights reserved. | Made with ❤️ for students</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

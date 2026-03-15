@@ -1,0 +1,26 @@
+{
+  "quiz": [
+    {
+      "id": 1,
+      "question": "What type of activities excite you the most?",
+      "options": ["Solving complex problems", "Working with people", "Creating art", "Building things", "Analyzing data", "Teaching concepts"],
+      "scores": {"tech": [10,2,1,8,9,4], "creative": [2,3,10,1,2,5]}
+    }
+  ],
+  "careers": [
+    {
+      "id": 1,
+      "title": "Software Engineer",
+      "salary": "$120,000",
+      "demand": "Very High",
+      "icon": "💻"
+    }
+  ],
+  "resources": [
+    {
+      "title": "Coursera",
+      "url": "https://coursera.org",
+      "description": "Professional certificates"
+    }
+  ]
+}
